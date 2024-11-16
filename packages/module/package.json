@@ -26,9 +26,9 @@
   ],
   "scripts": {
     "prepack": "nuxt-module-build prepare && nuxt-module-build build",
-    "dev": "nuxi dev playground",
-    "dev:build": "nuxi build playground",
-    "dev:prepare": "nuxt-module-build build --stub && nuxt-module-build prepare && nuxi prepare playground",
+    "dev": "node init && nuxi dev playground",
+    "dev:build": "node init && nuxi build playground",
+    "dev:prepare": "node init && nuxt-module-build build --stub && nuxt-module-build prepare && nuxi prepare playground",
     "lint": "eslint .",
     "test": "vitest run",
     "test:watch": "vitest watch",

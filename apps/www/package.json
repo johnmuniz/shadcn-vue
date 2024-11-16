@@ -6,13 +6,13 @@
     "dist"
   ],
   "scripts": {
-    "dev": "vitepress dev",
-    "build": "vitepress build",
+    "dev": "node init && vitepress dev",
+    "build": "node init && vitepress build",
     "preview": "vitepress preview",
     "typecheck": "vue-tsc",
     "typecheck:registry": "vue-tsc -p tsconfig.registry.json",
-    "build:registry": "tsx ./scripts/build-registry.ts",
-    "build:registry-strict": "pnpm typecheck:registry && tsx ./scripts/build-registry.ts",
+    "build:registry": "node init && tsx ./scripts/build-registry.ts",
+    "build:registry-strict": "node init && pnpm typecheck:registry && tsx ./scripts/build-registry.ts",
     "docs:gen": "tsx ./scripts/autogen.ts"
   },
   "dependencies": {
